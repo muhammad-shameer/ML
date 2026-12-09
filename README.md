@@ -19,4 +19,3 @@ If you want to read the actual stuff in a proper flow, I would suggest reading t
 - `back_propagation.ipynb`: a raw version of the concepts. I would call this the notetaking part because I added cells and code without taking into account the flow of the overall program
 
 If you want to read the actual stuff in a proper flow, I would suggest reading the `Value_Class.ipynb` notebook.
->>>>>>> ec4d5ae24c83d4c9d0900e7918a059ac85bb62dc
